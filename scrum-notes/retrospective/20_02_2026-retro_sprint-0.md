@@ -1,5 +1,10 @@
+## Retrospective – Sprint 0 (20 Feb 2026)
+
+[Back to Scrum Notes](../Index.md) · [Back to Home](../../Home.md)
+
 **Describe the documentation task**
-For reflecting on our teamwork we are going to document that in a retromat
+
+For reflecting on our teamwork we are going to document that in a Retromat.
 
 We will use these points:
 
