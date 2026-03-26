@@ -5,12 +5,11 @@ Rick → tech lead (bewaakt technische keuzes, code‑kwaliteit en reviews)
 
 Maksim → documentation lead (houdt README, Handover, issues en Figma‑samenvattingen actueel)
 
----
-
 Joost -> combination of Front End and Back End
 
 
----
+***
+
 
 * Rick works on the project on Monday, Wednesday, Friday.
 
