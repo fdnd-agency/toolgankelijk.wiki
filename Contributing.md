@@ -9,6 +9,9 @@ Maksim → documentation lead (houdt README, Handover, issues en Figma‑samenva
 
 Joost -> combination of Front End and Back End
 
+
+---
+
 * Rick works on the project on Monday, Wednesday, Friday.
 
 * Stick to the agreements/code conventions made in the contributing.md
