@@ -1,6 +1,3 @@
-## Retrospective – Sprint 0 (20 Feb 2026)
-
-[Back to Scrum Notes](../Index.md) · [Back to Home](../../Home.md)
 
 **Describe the documentation task**
 
