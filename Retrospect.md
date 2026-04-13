@@ -6,9 +6,8 @@ For reflecting on our teamwork we are going to document that in a Retromat.
 We will use these points:
 
 https://retromat.org/en/?id=22-62-50
- 
 
-**Temperature Reading ([#22](https://retromat.org/en/?id=22))**
+## Temperature Reading ([#22](https://retromat.org/en/?id=22))
 Participants mark their 'temperature' (mood) on a flipchart
 
 Prepare a flipchart with a drawing of a thermometer from freezing to body temperature to hot. Each participant marks their mood on the sheet.
@@ -24,7 +23,7 @@ Het was een rommelig project waar we instapte maar de briefing maakte alles wel 
 
 <img width="440" height="540" alt="Image" src="https://github.com/user-attachments/assets/7c5a6f21-05e5-4f88-9b0d-7a848f691704" />
 
-**Expectations ([#62](https://retromat.org/en/?id=62))**
+## Expectations ([#62](https://retromat.org/en/?id=62))
 
 <img width="2300" height="916" alt="Image" src="https://github.com/user-attachments/assets/a21d585a-49e4-4b99-84b9-211f5c751a73" />
 
@@ -39,7 +38,7 @@ Each person fills out the top half for themselves. When everyone is finished, th
 When the papers made it around the room, take some time to review and share observations.
 
 
-**Wish granted ([#50](https://retromat.org/en/?id=50))**
+## Wish granted ([#50](https://retromat.org/en/?id=50))
 
 <img width="1244" height="694" alt="Image" src="https://github.com/user-attachments/assets/3216f13e-34b3-43ef-a2df-5b541a1602ab" />
 
@@ -52,6 +51,7 @@ Give participants 2 minutes to silently ponder the following question: 'A fairy 
 - Ask for help for any feedback
 - Learning more about each other to show code to each other
 
+# 10 April 2026 
 
 ****Action Items****
 
