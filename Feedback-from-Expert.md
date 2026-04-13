@@ -1,5 +1,3 @@
-## Feedback from Expert – 9 Mar 2026
-
 [Back to Scrum Notes](../Index.md) · [Back to Home](../../Home.md)
 
 On Monday, March 9, Rijk van Zanten, the founder of Directus, visited to talk about how this came to be. During this, he gave us some feedback on our project.
