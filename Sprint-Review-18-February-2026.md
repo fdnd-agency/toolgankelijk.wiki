@@ -1,9 +1,3 @@
-## Sprint Review 0 – 18 Feb 2026
-
-[Back to Scrum Notes](../Index.md) · [Back to Home](../../Home.md)
-
-**Describe the documentation task**
-
 For the briefing/sprint review we talk to the client about the refactoring of code for the application Toolgankelijk in this issue.
 
 The Sprint review is planned online at 11:30 on Wednesday February 18th.
