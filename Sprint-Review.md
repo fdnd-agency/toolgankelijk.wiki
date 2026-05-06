@@ -186,3 +186,20 @@ Functionality & User Feedback: During the database checks, the clients noted tha
 Spelling: A quick note to double-check spelling across the app (for example, "Partner-overzicht" should be one word without an 's').
 
 Next Steps: Lisette will contact Mark Werkman (Product Owner at GVB) to schedule an on-site visit for the team around the end of May. The goal is to present the tool, conduct a "soft launch," and use the opportunity to ask GVB's in-house UX/accessibility experts targeted questions for further improvements.
+
+# 7 May 2026
+
+This is the last check up before testing the product to the product owner. In this sprint review we have a new member a CMD-student who helps with the design system. We determined that we will do the sprint review agenda in this order
+
+ -> Introduction
+   -> Tom: Presenting design system
+   -> Joost: Login/Account page
+   -> Miel: Dropdown and cleaning the code
+   -> Maksim: Checklist and the running Audit
+
+
+ Questions for the client:
+ - Is the register page necessary?
+ - What do you think of when running the audit you will receive the results in a dialog which will redirect you to the checklist? (putting the checklist on another location)
+ - What is the priority of the bugs in the web application?
+ - What do you want on the info page?
