@@ -191,14 +191,15 @@ Next Steps: Lisette will contact Mark Werkman (Product Owner at GVB) to schedule
 
 This is the last check up before testing the product to the product owner. In this sprint review we have a new member a CMD-student who helps with the design system. We determined that we will do the sprint review agenda in this order
 
- -> Introduction
-   -> Tom: Presenting design system
-   -> Joost: Login/Account page
-   -> Miel: Dropdown and cleaning the code
-   -> Maksim: Checklist and the running Audit
+**Agenda**
+1. Introduction
+2. Tom: Presenting design system
+3. Joost: Login/Account page
+4. Miel: Dropdown and Subheader
+5. Maksim: Checklist and the running Audit
+6. Questions
 
-
- Questions for the client:
+** Questions for the client**
  - Is the register page necessary?
  - What do you think of when running the audit you will receive the results in a dialog which will redirect you to the checklist? (putting the checklist on another location)
  - What is the priority of the bugs in the web application?
