@@ -128,3 +128,93 @@ Retrospective Evaluation
 The team gave the retrospective a rating of 3-4 out of 5. The retrospective was perceived as good because it resulted in direct action items, so the team immediately knows what they can start working on.
 
 # May 8th 2026
+
+Action Items from Previous Sprint
+
+Pull Request Deadline: Discussed the need for PRs to be submitted well before the competition/sprint review.
+
+Issue Documentation: Not fully addressed or picked up.
+
+Automated Tester: Successfully set up and targets achieved.
+
+Weekly Code Reviews: Planned, but did not happen structurally due to lectures and other obligations.
+
+What Went Well
+
+Efficiency: Fast handling of PRs, even shortly before the sprint review.
+
+Collaboration: High-quality feedback exchange between team members.
+
+Design Implementation: Part of the new design is already integrated; the client is pleased.
+
+Stand-ups: Running smoothly; everyone is aligned on tasks.
+
+Communication: Reliable and accessible team communication.
+
+Client Satisfaction: The client officially approved the new design.
+
+Professionalism: Team is generally on time and reports absences properly.
+
+What Could Be Improved
+
+Preparation: Insufficient preparation for meetings.
+
+Onboarding: Limited initial project info made it difficult to get started.
+
+Time Management: Cutting it too close (e.g., PRs submitted 15 minutes before the review).
+
+Quality Control: Various bugs in the application and occurrences of code regression (old features accidentally deleted during new updates).
+
+Code Reviews: Need to be more frequent and thorough.
+
+Scope: Too many new features planned; goals were unrealistic.
+
+Follow-through: Action items from the previous sprint were not addressed.
+
+Technical: Lack of progressive enhancement (missing fallbacks for different browsers).
+
+Prioritization (Voting)
+
+The team voted on improvement points:
+
+Sprint Review Preparation: 6 votes
+
+Code Review/Bugs: 4 votes
+
+Other points: 1-2 votes each
+
+New Action Items
+
+[ ] Sprint Review Prep: Major preparations on Friday (week prior); final checks and questions ready by Monday/Wednesday. — Assignee: Miel
+
+[ ] Scope Management: Avoid over-scheduling; clean up the Kanban board.
+
+[ ] Bug Management: Audit all bugs and prioritize using MoSCoW and Planning Poker during Sprint Planning.
+
+[ ] Feedback: Ask Joost for feedback before the Sprint Planning.
+
+[ ] Testing: Write a test for every bug fix to prevent regressions.
+
+[ ] Review: Check status of Action Items at the end of the week. — Assignees: Miel & Tom
+
+[ ] Infrastructure: Set up tests on Monday.
+
+Sprint Planning: Next Week
+
+Timing: Planning takes place on Monday.
+
+Note: Short sprint due to Ascension Day (Hemelvaart). Most work must be finished by next Wednesday.
+
+Focus: Prioritizing bug fixes and processing review feedback over adding new features.
+
+Scope Adjustment: Core features are ready; Dark/Light mode has been intentionally removed from the scope to manage workload.
+
+Sprint Review Details
+
+When: Wednesday, May 20th at 2:00 PM.
+
+Attendance: UX Designers and Front-end Developers.
+
+Workflow: Team gathers on-site first to discuss the presentation before heading to the review together.
+
+Deadlines: PowerPoint and questions must be finalized by Wednesday.
