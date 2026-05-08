@@ -185,19 +185,17 @@ Other points: 1-2 votes each
 
 New Action Items
 
-[ ] Sprint Review Prep: Major preparations on Friday (week prior); final checks and questions ready by Monday/Wednesday. — Assignee: Miel
+[ ] Sprint Review Prep: Major preparations on Friday (week prior); final checks and questions ready by Monday/Wednesday. — Assigned: Miel
 
-[ ] Scope Management: Avoid over-scheduling; clean up the Kanban board.
+[ ] Bug Management: Audit all bugs and prioritize using MoSCoW and Planning Poker during Sprint Planning. — Assigned: Joost
 
-[ ] Bug Management: Audit all bugs and prioritize using MoSCoW and Planning Poker during Sprint Planning.
+[ ] Feedback: Ask Joost for feedback before the Sprint Planning. — Assigned: Miel
 
-[ ] Feedback: Ask Joost for feedback before the Sprint Planning.
+[ ] Testing: Ensure a test is written for every bug fix to prevent regressions. — Assigned: Maksim
 
-[ ] Testing: Write a test for every bug fix to prevent regressions.
+[ ] Review: Check status of Action Items at the end of the week. — Assigned: Miel & Tom
 
-[ ] Review: Check status of Action Items at the end of the week. — Assignees: Miel & Tom
-
-[ ] Infrastructure: Set up tests on Monday.
+[ ] Infrastructure: Help each team member set up tests on Monday. — Assigned: Maksim
 
 Sprint Planning: Next Week
 
