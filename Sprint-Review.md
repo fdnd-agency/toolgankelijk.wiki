@@ -204,3 +204,25 @@ This is the last check up before testing the product to the product owner. In th
  - What do you think of when running the audit you will receive the results in a dialog which will redirect you to the checklist? (putting the checklist on another location)
  - What is the priority of the bugs in the web application?
  - What do you want on the info page?
+
+
+
+The appointment for testing the tool at GVB is scheduled for May 20. This is the final sprint review before we execute the soft launch.
+
+Tom explained the design system, mentioning that atomic design is part of the structure of the component library. The first draft of the homepage was also shown to the client. The client thought this design looked good and felt much calmer. We will continue with this design for the delivery on May 20.
+
+Joost showed the account page, demonstrating how to log out and view your name and email. The client found the login and account pages to be an improvement over the previous version.
+
+Next, Miel showed the subheader, explaining that some elements have been merged. As a result, the breadcrumbs are now in the subheader instead of the header. The client thought it was a good idea to create a sidebar for the principle page.
+
+Maksim demonstrated that the checklist is now functional and that when running an audit, you can see how many URLs are being retrieved. This means the tool is now fully operational.
+
+The progress bar on the overview page needs to look simple: a progress bar showing the total result. When you click on a partner, you can access the detailed data from the client. Here, there are two progress bars for manual and automatic testing.
+
+The client gave feedback that the product does not necessarily have to be finished since the web application is still in a testing phase. The priority lies in refactoring the principle and checklist pages, as they have not yet been refactored. It is a mission to write a good handover including any potential future challenges.
+
+However, it is important to prepare the visit to GVB thoroughly so that the product looks good. To achieve this, we will further develop the new design that Tom explained and avoid creating too many new features due to time constraints.
+
+During our sprint planning next week, we will determine which features are best to implement before May 20. Features that cannot be completed will be placed in the backlog.
+
+There were no questions from Toolgankelijk for FDND Agency.
