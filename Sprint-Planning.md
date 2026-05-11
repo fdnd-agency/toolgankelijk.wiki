@@ -53,16 +53,16 @@ Checklist: Work on the display and functionality of this on the page.
 
 ## Action Items
 
-- [] Tom: Work on minor style changes (8 points, deadline: next Wednesday).
-- [] Tom: Create pull request for header and hamburger menu work.
-- [] Miel: Fix pagination bug.
-- [] Team: Remove fake content (Google, Rik, FD&D) for the test demo.
-- [] Team: Start subheader refinement including breadcrumbs.
-- [] Team: Create progress bar component.
-- [] Team: Implement audit live progress tracking (backend).
-- [] Team: Develop checkbox component for the checklist.
-- [] Team: Add authentication checks to the audit tool.
-- [] Team: Implement Info page (scheduled for next week).
+[] Tom: Work on minor style changes (8 points, deadline: next Wednesday).
+[] Tom: Create pull request for header and hamburger menu work.
+[] Miel: Fix pagination bug.
+[] Team: Remove fake content (Google, Rik, FD&D) for the test demo.
+[] Team: Start subheader refinement including breadcrumbs.
+[] Team: Create progress bar component.
+[] Team: Implement audit live progress tracking (backend).
+[] Team: Develop checkbox component for the checklist.
+[] Team: Add authentication checks to the audit tool.
+[] Team: Implement Info page (scheduled for next week).
 
 ## Design Review
 
