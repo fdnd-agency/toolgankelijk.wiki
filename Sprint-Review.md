@@ -226,3 +226,42 @@ However, it is important to prepare the visit to GVB thoroughly so that the prod
 During our sprint planning next week, we will determine which features are best to implement before May 20. Features that cannot be completed will be placed in the backlog.
 
 There were no questions from Toolgankelijk for FDND Agency.
+
+
+## Sprint Review: 21 May 2026
+
+This sprint review was held in person at the GVB office in Amsterdam. In this meeting, we presented the latest design system and did a live demo of the tool to the client to get their feedback.
+
+### Agenda
+
+* **Tom:** Presenting the new design system and homepage.
+* **Joost & Miel:** Front-end components, Info page, and Homepage code.
+* **Maksim:** Back-end, database, and running the live demo.
+* **Feedback & Questions.**
+
+---
+
+### Development & Features
+
+**Design System**
+Tom explained the new design system. When he joined the project, the old design was inconsistent and had too much heavy magenta (pink). Tom created a blueprint with better colors, clear grids, and more space (padding and margins). This extra space gives the application a much calmer and more professional look. He also redesigned the homepage so users can see the audit progress of all partners (like GVB and EBS) right away, without clicking through too many screens.
+
+**Front-End Components**
+Miel and Joost showed how they translated the new design into actual code. They built reusable components, like dialog pop-ups and buttons. Because everything is built as a component, the code is much cleaner. If we need to change a button or add a new partner, we only have to do it in one place. 
+
+**Live Demo & Back-End**
+The team tried to do a live demo by adding GVB as a partner and starting an automated audit. Unfortunately, we ran into a few bugs. We were working on an older branch, and there was an issue with the database permissions (admin rights) that blocked us from saving the new audit. 
+
+---
+
+### Feedback from the Client
+
+* **AA vs. AAA Scores:** The client (Marc) noticed a mistake in our dummy data. The screen showed a 50% score for AA and an 80% score for AAA. He explained that this is impossible because the rules build on top of each other. You need to complete AA before you can reach AAA. We need to fix how we show these scores.
+* **Loading Indicator:** When we started the audit during the demo, the screen looked frozen. The client requested that we add a clear progress bar or loading spinner (like WeTransfer uses). Users need to know that the tool is actually running the check in the background.
+* **Usability vs. Accessibility:** The client reminded us that a 100% accessible website is not always user-friendly. For example, some people turn off animations for accessibility, but a loading animation is actually very helpful. We need to make sure we keep essential animations so the user understands what the system is doing.
+
+---
+
+### Next Steps
+
+Our main focus for the next sprint is to fix the database write-permission bugs so the audit tool works smoothly in the live environment. We will also add a loading bar for the audits and fix the logic for the AA/AAA scores.
