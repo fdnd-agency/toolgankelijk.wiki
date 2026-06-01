@@ -1,4 +1,4 @@
-# Feedbackformulier: Samenwerking & Respect
+# Feedbackformulier: Samenwerking
 
 Dit formulier helpt ons om inzicht te krijgen in hoe we samenwerken en hoe we op een respectvolle manier met elkaar omgaan. Vul het formulier eerlijk en constructief in.
 
