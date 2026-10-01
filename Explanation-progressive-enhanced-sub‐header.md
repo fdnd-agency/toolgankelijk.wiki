@@ -27,12 +27,14 @@ The subheader has three parts:
 | `filterForm.svelte` | organism | GET form with the filters of the current page |
 | `formOverlay.svelte` | template | Overlay with a `<dialog>` for the add form |
 
-Helpers and routes:
+Helpers, queries and routes:
 
 | File | Role |
 |---|---|
 | `utils/breadcrumbPath.js` | Builds a path from partner, URL and principle. Used on the server and in the browser. |
-| `utils/filters.js` | `createFilter()` reads and validates a filter from the URL. `sortByText()` sorts. |
+| `utils/filters.js` | `createFilter()` reads and validates a filter from the URL. `sortOptions` holds the sort choices. |
+| `server/queries/partner.js` | GraphQL queries with a `sort` argument for partners and URLs |
+| `server/repositories/partnerRepository.js` | Turns the sort choice (`a-z` / `z-a`) into a Directus sort (`title` / `-title`) |
 | `routes/navigate/+server.js` | Redirects a breadcrumb choice to the right page when there's no JavaScript |
 
 ---
@@ -80,18 +82,30 @@ Helpers and routes:
 
 Each page decides which filters it has. Its `load()` returns them and the subheader shows them.
 
-| Page | Filters |
-|---|---|
-| `/` | Sort by (A-Z / Z-A) |
-| `/[websiteUID]` | Sort by (A-Z / Z-A) |
-| `/[urlUID]` | Principle, Level |
-| `/[principleUID]` | Description (Simple / Official), Level |
+| Page | Filters | Handled by |
+|---|---|---|
+| `/` | Sort by (A-Z / Z-A) | Directus query |
+| `/[websiteUID]` | Sort by (A-Z / Z-A) | Directus query |
+| `/[urlUID]` | Principle, Level | Page data |
+| `/[principleUID]` | Description (Simple / Official), Level | Page data |
 
 ### Without JavaScript
 - A `<form method="GET">` with one select per filter and an "Apply" button.
 - The choice ends up in the URL (for example `?niveau=AA`). The `load()` filters the data on the server.
 - `createFilter()` only accepts existing options. An invalid value falls back to the first option.
 - Saving the checklist keeps the filters: `?niveau=AA&beschrijving=simpel&/updateChecklist`.
+
+### Sorting with Directus
+Sorting happens in the GraphQL query, so Directus sorts **all** items before the page of 20 is taken:
+
+```
+?sort=z-a  →  createFilter() checks: only 'a-z' or 'z-a' allowed
+           →  repository: 'z-a' → '-title'
+           →  toolgankelijk_website(limit: 20, offset: 0, sort: ["-title"])
+```
+
+- Partners are sorted on `title`, the URLs of a partner on `name` (`urls(sort: ["name"])`).
+- Only the fixed values `title`/`-title` and `name`/`-name` reach the query. Nothing from the URL ends up in it directly.
 
 ### With JavaScript
 - A choice filters right away with `requestSubmit()`. SvelteKit handles the GET form without a reload.
@@ -119,6 +133,7 @@ Each page decides which filters it has. Its `load()` returns them and the subhea
 | Add | Link → overlay from the server → POST with a reload | Modal, saving without a reload, loading state |
 | Breadcrumbs | Choice + "Ga" → `/navigate` → redirect | Navigates right away with `goto()` |
 | Filters | Choice + "Apply" → GET with a reload | Filters right away without a reload, focus stays where it is |
+| Sorting | Directus sorts in the query | Same query, called through the client router |
 | Select | Regular select with a fallback arrow | Styled dropdown with an animation (Chromium) |
 
 ---
@@ -129,6 +144,7 @@ Each page decides which filters it has. Its `load()` returns them and the subhea
 - The old `NavButton` dropdowns in the breadcrumbs were replaced (about 150 lines of CSS less).
 - The placeholder "Levels" and "Principles" filter buttons were replaced by real filters.
 - In the checklist, the separate level select and the per-criterion simple/official button (which used `classList.toggle`) were replaced by filters.
+- Sorting moved from JavaScript (per page of 20) into the Directus query (across all items).
 - **Bug:** the `addPartner` action was missing the import of `normalizeHttpUrl`, so adding a partner always failed.
 - The form actions now check whether the user is logged in.
 - Global `:global(.navbutton)` styles in `dialog.svelte` were removed. They gave every button on the site a white border.
@@ -142,6 +158,7 @@ Each page decides which filters it has. Its `load()` returns them and the subhea
 - **Trade-off around WCAG 3.2.2 (On Input):** with JS, the breadcrumbs navigate as soon as a choice is made. In browsers where the arrow keys already fire a `change` on a closed select, a keyboard user can end up on another page by accident. The filters are less affected, because they stay on the same page and keep the focus.
 
 ## Known limitations
-- Sorting happens per page of 20 items (pagination). To sort across all items, the sorting has to move into the Directus query.
 - The customizable select styling only works in Chromium. Other browsers get the fallback.
+- The principle, level and description filters work on the data the page already loads, not in a Directus query.
+
 
