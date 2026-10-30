@@ -56,3 +56,20 @@ The final results of the pitch:
 
 ### Gather Data - Mad Sad Glad (#7)
 <img width="500" alt="Media (4)" src="https://github.com/user-attachments/assets/31e7579e-1adc-4feb-80e0-38d005c22759" />
+
+### Generate insights - Remember the Future (#37)
+>Imagine the next iteration is perfect. What is it like? What did you do?
+
+- Finish all the issues in the To Do column during the sprint.
+- Get a better understanding of how much work we can realistically complete in one sprint.
+- Make sure tasks are small, clear, and easy for everyone to understand and pick up.
+- Make sure the Product Owner and stakeholders are happy with the results we deliver.
+- Use the feedback from the previous sprint to improve the way we work in the next sprint.
+- Ask the Product Owner and stakeholders for clear feedback so we know what needs to be improved.
+- Communicate clearly and openly with each other within the team.
+- Keep meetings short, useful, and focused on the important topics.
+- Improve the Definition of Done in the issue templates so everyone knows when a task is considered finished.
+
+**How to achieve these goals?**
+- Learn more about the Agile/Scrum workflow and get a better understanding of how to use it in our daily work.
+
