@@ -43,3 +43,16 @@ The final results of the pitch:
 | Seb | Seb to Sieuwke: "Thank you for clarifying with the Product Owner what he expects from the project." | "Next sprint I want to apply the DoR more." |
 | Tin | Tin to Seb: "Thank you for your communication, hard work, and input this sprint. You did great with the filters and with adding PE to them." | "Next sprint I would like to actually finish my tasks and be able to show more work than I did this sprint." |
 | Sieuwke | Sieuwke to Tin: "Thank you for your communication and for contacting Nienke with your questions. We can use the feedback on other places on the website as well." | "Next sprint I want to prioritize the issues/user stories better." |
+
+
+***
+
+## 30 October 2026
+
+[Link of used Retromat](https://retromat.org/en/?id=18-7-37-117-23)
+
+### Check In - Amazon Review (#18)
+<img width="500" alt="Media (2)" src="https://github.com/user-attachments/assets/7dcc9a67-aa1a-4c1c-a9bb-e3e8ac0b902a" />
+
+### Gather Data - Mad Sad Glad (#7)
+<img width="500" alt="Media (4)" src="https://github.com/user-attachments/assets/31e7579e-1adc-4feb-80e0-38d005c22759" />
