@@ -60,7 +60,7 @@ The final results of the pitch:
 ### Generate insights - Remember the Future (#37)
 >Imagine the next iteration is perfect. What is it like? What did you do?
 
-- Finish all the issues in the To Do column during the sprint.
+- Finish all the issues in the 'To Do' column during the sprint.
 - Get a better understanding of how much work we can realistically complete in one sprint.
 - Make sure tasks are small, clear, and easy for everyone to understand and pick up.
 - Make sure the Product Owner and stakeholders are happy with the results we deliver.
@@ -70,6 +70,10 @@ The final results of the pitch:
 - Keep meetings short, useful, and focused on the important topics.
 - Improve the Definition of Done in the issue templates so everyone knows when a task is considered finished.
 
-**How to achieve these goals?**
-- Learn more about the Agile/Scrum workflow and get a better understanding of how to use it in our daily work.
+### Decide what to do - Maximize Follow Through (#117)
+| Action | Motivation | Ease | Reminder |
+|---|---|---|---|
+| Keep track of issues on the project board | Happy teammates | Every stand-up we will look at the project board | Task of the scrum master |
+| Getting feedback from the UX-expert and stakeholder | Being able to work on the issues faster | Sending e-mails when there is a question | At the stand-up, if there are problems |
+| Applying Atomic Design every time you work on a component | Happy teammates and better teamwork within the same repository | Check every time you work in a component if the placement is correct | Add it to the DoD's in the issues |
 
