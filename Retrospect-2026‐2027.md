@@ -77,3 +77,7 @@ The final results of the pitch:
 | Getting feedback from the UX-expert and stakeholder | Being able to work on the issues faster | Sending e-mails when there is a question | At the stand-up, if there are problems |
 | Applying Atomic Design every time you work on a component | Happy teammates and better teamwork within the same repository | Check every time you work in a component if the placement is correct | Add it to the DoD's in the issues |
 
+### Close the retrospective - Feedback Door - Smilies (#23)
+<img width="500" alt="Media (5)" src="https://github.com/user-attachments/assets/d0110cb8-d299-42c4-8faa-c16699ba1253" />
+
+
